@@ -2,9 +2,17 @@ version: 2
 updates:
   - package-ecosystem: github-actions
     directory: /
+    groups:
+      github-actions:
+        patterns:
+          - "*"
     schedule:
       interval: weekly
   - package-ecosystem: julia
+    groups:
+      julia-dependencies:
+        patterns:
+          - "*"
     ignore:
       - dependency-name: Microbiome
     directories:
